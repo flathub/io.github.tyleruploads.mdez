@@ -16,8 +16,17 @@ modules:
     buildsystem: cmake-ninja
     sources:
       - type: archive
+<<<<<<< HEAD
         url: https://api.github.com/repos/tyleruploads/mdez/tarball/v0.15.0
+<<<<<<< HEAD
         sha256: fca4bc77516e4a306bc0f6c855cd02ef3ffa90c48c1a8526e9a98915506d8d9f
+=======
+        sha256: fdfd59aa72a64a624b3948aa54c8897c7bcdd826d0ad9887f14457d10bbdb9a2
+=======
+        url: https://api.github.com/repos/tyleruploads/mdez/tarball/v0.17.0
+        sha256: a24b99b9c2ca71ba2256c859f2dcbd6f8cf2ad8a754e0b4424aeb14768680b93
+>>>>>>> 40175a8 (Update manifest for v0.17.0)
+>>>>>>> 22713fc (Update manifest for v0.17.0)
         dest-filename: mdez.tar.gz
         x-checker-data:
           type: json
